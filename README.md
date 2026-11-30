@@ -12,6 +12,8 @@ Search developer jobs posted in the last 7 days in the US and Canada, with poste
 
 [RoleWeek](https://roleweek.com) is a free job board for software developers. Roles come straight from employers' own hiring systems (Workday, Greenhouse and more), are checked daily, and leave RoleWeek 7 days after their posted date. Each role links to the employer's own posting, so candidates apply on the employer's site.
 
+For employers: listing is free and automatic, with nothing to post. An employer can also pay to sponsor a role: it stays on the lists for 30 days in one city or on the Remote list, labeled Sponsored, and candidates still apply on the employer's own site. The price is US$149 per city for 30 days; the first 10 employers pay US$49 for their first 30 days in one city. Details: [roleweek.com/employers](https://roleweek.com/employers/).
+
 This repository holds the connector's documentation and its registry manifest ([server.json](server.json)). The connector is a hosted service: there is nothing to install or run.
 
 ## Add it
